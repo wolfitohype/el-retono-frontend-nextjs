@@ -1,0 +1,7 @@
+# .env NO se excluye: Dokploy lo escribe aquí y el build lo necesita
+node_modules
+.next
+dist
+.git
+npm-debug.log
+*.log
