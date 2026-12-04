@@ -15,11 +15,11 @@
     "motion": "^12.16.0",
     "next": "15.5.29",
     "next-sitemap": "^4.2.3",
-    "react": "19.1.10",
+    "react": "19.3.1",
     "react-countup": "^6.5.3",
-    "react-dom": "19.1.10",
-    "react-icons": "^5.5.0",
-    "tailwind-merge": "^3.3.0",
+    "react-dom": "19.3.1",
+    "react-icons": "^5.7.0",
+    "tailwind-merge": "^3.7.2",
     "waait": "^1.0.5"
   },
   "devDependencies": {
