@@ -34,6 +34,7 @@ export const metadata: Metadata = {
 const navLinks = [
     { label: 'Inicio', href: '/' },
     { label: 'Servicios', href: '/servicios' },
+    { label: 'Blog', href: 'https://blog.elretono.org' },
     { label: 'Contacto', href: '/contacto' },
 ];
 
