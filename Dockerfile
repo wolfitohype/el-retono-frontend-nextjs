@@ -2,7 +2,7 @@
 # - dependencias exactas del lockfile (npm ci)
 # - los archivos de la app son de root (solo lectura para la app)
 # - el proceso corre como el usuario sin privilegios "node"
-FROM node:22-alpine AS builder
+FROM node:25-alpine AS builder
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
 ARG NEXT_PUBLIC_API_URL
@@ -14,7 +14,7 @@ COPY . .
 # leer next.config.ts. Al subir a Next 16 se puede agregar.
 RUN npm run build
 
-FROM node:22-alpine
+FROM node:25-alpine
 WORKDIR /app
 ENV NODE_ENV=production
 ENV NEXT_TELEMETRY_DISABLED=1
