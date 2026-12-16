@@ -16,7 +16,8 @@ interface SideNavbarProps {
 const navLinks = [
     { label: 'Inicio', href: '/', number: '01' },
     { label: 'Servicios', href: '/servicios', number: '02' },
-    { label: 'Contacto', href: '/contacto', number: '03' },
+    { label: 'Blog', href: 'https://blog.elretono.org', number: '03' },
+    { label: 'Contacto', href: '/contacto', number: '04' },
 ]
 
 function MobileSideNavbar({ isOpen, setIsOpen }: SideNavbarProps) {

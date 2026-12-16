@@ -218,6 +218,10 @@ Beneficios:
 
 URL: https://elretono.org/servicios/diseno-3d-jardin-tampico-madero-altamira
 
+## Blog
+
+El Retoño publica guías de jardinería en https://blog.elretono.org: plantas de interior, jardín y pasto, plagas y enfermedades, fertilizantes y tierra, clima cálido y temporada. Cada artículo contesta una búsqueda real, cita fuentes de universidades y servicios de extensión agrícola, y adapta la información al clima de Tampico, Madero y Altamira. Índice: https://blog.elretono.org/llms.txt. Texto completo: https://blog.elretono.org/llms-full.txt.
+
 ## Contacto
 
 Estamos listos para transformar tus áreas verdes. Canales disponibles:

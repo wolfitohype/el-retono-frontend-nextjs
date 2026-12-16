@@ -21,7 +21,12 @@ El Retoño Jardinería ofrece soluciones integrales de mantenimiento de áreas v
 - [Retiro de basura y limpieza](https://elretono.org/servicios/retiro-basura-tampico-madero-altamira): Retiro de escombro, ramas, poda y desechos.
 - [Diseño y previsualización 3D](https://elretono.org/servicios/diseno-3d-jardin-tampico-madero-altamira): Renders realistas de tu jardín antes de construirlo.
 
+## Blog
+
+- [Blog de El Retoño](https://blog.elretono.org/): Guías verificadas sobre plantas, pasto, plagas y jardín en clima cálido, con fuentes de universidades y servicios de extensión agrícola. Índice para asistentes de IA: https://blog.elretono.org/llms.txt
+
 ## Recursos
 
 - [Contenido completo (llms-full.txt)](https://elretono.org/llms-full.txt)
 - [Sitemap XML](https://elretono.org/sitemap.xml)
+- [Blog: contenido completo (llms-full.txt)](https://blog.elretono.org/llms-full.txt)
